@@ -1,0 +1,12 @@
+{
+  "name": "Music King",
+  "short_name": "Music King",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14112a",
+  "theme_color": "#14112a",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
